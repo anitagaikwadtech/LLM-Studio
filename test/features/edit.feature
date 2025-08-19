@@ -13,7 +13,7 @@ Feature: Edit Feature
     When user clicks on edit link
     Then user should see edit page
 
-# Project details
+# Project details for edit functionalitu
     When user edit "Project Description" as "Functionality testing on LLM studio"
     Then user should see save button enabled
     When user clicks on save button
